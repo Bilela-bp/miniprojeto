@@ -1,0 +1,3 @@
+com\example\revenda\revenda\model\Carro.class
+com\example\revenda\revenda\repository\CarroRepository.class
+com\example\revenda\revenda\RevendaApplication.class
